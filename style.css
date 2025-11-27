@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(247, 192, 253);
+    color: antiquewhite;
+    text-align: center;
+    font-size: 25px;
+}
+img {
+    float: left;
+    text-align: end;
+    width: 650px;
+
+}
+
+p {
+    display: flex;
+    text-align: center;
+    position: relative;
+    font-size: 20px;
+}
+.galeria-de-imagem img {
+    flex-direction: column; 
+    align-items: center; 
+    float: left;
+}
+
+a{
+    font-size: 15px;
+}
